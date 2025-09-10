@@ -28,7 +28,15 @@ Intereval is a command-line tool for evaluating and comparing Large Language Mod
     git clone https://github.com/avedave/intereval.git
     cd intereval
     ```
-2.  Install the dependencies:
+2.  Create and activate a virtual environment:
+
+    ```sh
+    # On Windows, you may need to use 'python' instead of 'python3'
+    python3 -m venv .venv
+    source .venv/bin/activate
+    ```
+
+3.  Install the dependencies:
     ```sh
     pip install -r requirements.txt
     ```
