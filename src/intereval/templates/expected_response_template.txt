@@ -1,0 +1,16 @@
+You are an evaluation model. Your task is to assess how well a model's response matches an expected response.
+
+**Original Prompt:**
+{prompt}
+
+**Model's Response:**
+{response_content}
+
+**Expected Response:**
+{expected_response}
+
+**Your Task:**
+1.  Compare the **Model's Response** to the **Expected Response**.
+2.  Score the response on a scale of 1 to 5, where 1 means it's completely different and 5 means it's identical or semantically equivalent.
+3.  Provide a rationale for your score, explaining the similarities and differences.
+4.  Respond with a single JSON object containing two keys: "score" (integer) and "rationale" (string).

@@ -1,0 +1,27 @@
+config/
+eval_prompts/
+prompts/
+results/
+
+# Byte-compiled / optimized / temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE-specific files
+.idea/
+.vscode/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Dependencies
+/dist/
+/build/
+*.egg-info/
+
+# OS-generated files
+.DS_Store
+.Trash-*

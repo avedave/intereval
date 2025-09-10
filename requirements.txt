@@ -1,0 +1,5 @@
+ollama
+pyyaml
+InquirerPy
+rich
+python-frontmatter
